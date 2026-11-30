@@ -1,6 +1,6 @@
 # DPA-OS
 
-OS Linux yang dibangun **dari nol** buat laptop Acer Aspire ES1-132 (x86_64), **tampilannya kayak Windows** tapi tetap ringan dan dioptimasi. Nama DPA dari username laptopmu, `depa`. Tujuannya: OS yang super ringan, nggak ada bloat, tampilan familiar kayak Windows, dan sudah siap buat coding. **Tanpa AI lokal** — keputusan 2026-11-30: Ollama / OpenCode / Hermes tidak dipakai di DPA-OS, biar makin ringan.
+OS Linux yang dibangun **dari nol** buat laptop Acer Aspire ES1-132 (x86_64), **tampilannya kayak Windows** tapi tetap ringan dan dioptimasi. Nama DPA dari username laptopmu, `depa`. Tujuannya: OS yang super ringan, nggak ada bloat, tampilan familiar kayak Windows, dan sudah siap buat coding. **Tanpa AI apapun** — keputusan 2026-11-30: tidak ada AI lokal maupun cloud di DPA-OS. Tidak ada Ollama / OpenCode / Hermes, tidak ada asisten AI, Copilot, atau layanan AI lain. OS ini murni sistem operasi, biar makin ringan dan privasi penuh.
 
 > ⚠️ **Jujur dulu: ini baru scaffold, BUKAN OS yang sudah jadi.**
 > Yang ada di repo ini baru rencana, config, dan script persiapan. Belum ada satu paket LFS pun yang di-build. Build LFS beneran itu butuh **5–20+ jam** (di laptop ini bisa lebih lama lagi karena CPU-nya cuma 2 core), dan harus dites di QEMU dulu. Jangan install apa pun ke laptop beneran sebelum QEMU boot-nya lolos.
@@ -41,7 +41,7 @@ DPA-OS **bukan Windows beneran**, tapi Linux yang dibikin terasa kayak Windows. 
 - BusyBox / coreutils, bash, util-linux — tools dasar
 - Desktop ringan **LXQt, tampilan Windows-like** (BLFS, setelah base system jalan) — lihat `docs/windows-look.md`
 - Python 3.13, git, vim
-- **Tanpa AI lokal** — tidak ada Ollama / OpenCode / Hermes di DPA-OS (keputusan 2026-11-30)
+- **Tanpa AI apapun** — tidak ada Ollama / OpenCode / Hermes, tidak ada asisten AI / layanan AI lain di DPA-OS (keputusan 2026-11-30)
 - Ungoogled Chromium sebagai browser
 
 Yang **nggak** akan ada: snap, flatpak, telemetry, service yang nggak perlu, desktop berat (GNOME/KDE).

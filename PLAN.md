@@ -17,7 +17,7 @@ file ini hanya peta jalan dan checkpoint, bukan pengganti buku.
 - Target: x86_64 (`x86_64-lfs-linux-gnu`), hostname `dpa-os`,
   timezone `Asia/Jakarta`, locale `en_US.UTF-8`.
 - Desktop: LXQt (BLFS). Browser: Ungoogled Chromium. Agent lokal:
-  **Tanpa AI lokal** (keputusan 2026-11-30): tidak ada Ollama / OpenCode / Hermes di DPA-OS.
+  **Tanpa AI apapun** (keputusan 2026-11-30): tidak ada AI lokal maupun cloud di DPA-OS — tidak ada Ollama / OpenCode / Hermes, tidak ada asisten AI atau layanan AI lain.
 - Build host: JANGAN build di Aspire langsung kalau ada pilihan lain.
   Buku LFS Bab 2.2.1 menyarankan CPU minimal 4 core dan RAM minimal 8 GB.
   Aspire 2 core / 5,6 GB RAM — build tetap bisa, tapi "significantly
@@ -109,7 +109,7 @@ spek Aspire sudah terverifikasi 2026-11-30 (Celeron N3350, RAM 5,6 GB, WiFi iwlw
   pilih yang paling ringan; default: PipeWire kalau memungkinkan, kalau
   tidak PulseAudio), NetworkManager atau dhcpcd + wpa_supplicant.
 - Dev: Python 3.13, git, curl, vim, htop.
-- Agent lokal: **tidak ada** — Ollama / OpenCode / Hermes dihapus dari rencana DPA-OS (keputusan 2026-11-30).
+- AI: **tidak ada sama sekali** — tidak ada Ollama / OpenCode / Hermes, tidak ada asisten AI atau layanan AI lain di DPA-OS (keputusan 2026-11-30).
 - Browser: Ungoogled Chromium (build dari source itu berat — pertimbangkan
   binary / paket pihak ketiga yang tepercaya, atau tunda ke rilis berikutnya).
 - Estimasi: 3–8 jam, tergantung berapa paket BLFS yang diambil.

@@ -52,7 +52,7 @@ ada, nanti malah nggak cocok versinya.
   karena LFS memang tidak punya package manager.
 - Telemetry / iklan di Start menu: tidak ada.
 - Antivirus bawaan yang berat: tidak ada. Jaga kebiasaan pakai yang aman.
-- Cortana / asisten cloud / AI lokal: tidak ada di DPA-OS (keputusan 2026-11-30).
+- Cortana / asisten AI / AI apapun: tidak ada di DPA-OS (keputusan 2026-11-30).
 - Beratnya Windows 11: tidak. Target idle RAM DPA-OS < 600 MB di LXQt,
   sementara Windows 11 di Celeron N3350 + RAM 5,6 GB bakal ngos-ngosan
   dan disk 128 GB cepat habis.

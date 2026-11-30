@@ -1,0 +1,18 @@
+# dpa-os build outputs — never commit these
+sources/
+output/
+build/
+*.img
+*.qcow2
+*.iso
+*.log
+*.tar
+*.tar.xz
+*.tar.gz
+*.tar.bz2
+/mnt/lfs/
+lfs/
+*.o
+a.out
+dummy
+dummy.c
